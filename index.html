@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Mohammednur Seid is a passionate IT student at Bahir Dar University and a Full-Stack Developer specializing in Java, C#, Python, SQL, and MVC architectures.">
+    <meta name="keywords"
+        content="Mohammednur Seid, Portfolio, IT Student, Developer, Bahir Dar University, Java, Python, Flask, JavaFX, C#">
+    <title>Mohammednur Seid | IT Student &amp; Developer</title>
+    <!-- Google Fonts - Outfit -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <!-- Prevent theme flicker on reload -->
+    <script>
+        if (localStorage.getItem('portfolio-theme') === 'light') {
+            document.documentElement.setAttribute('data-theme', 'light');
+        }
+    </script>
+    <!-- FontAwesome for technical icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="logo">MS</div>
+        <ul class="nav-links">
+            <li><a href="#home"><i class="fas fa-home"></i><span>Home</span></a></li>
+            <li><a href="#about"><i class="fas fa-user"></i><span>About</span></a></li>
+            <li><a href="#skills"><i class="fas fa-code"></i><span>Skills</span></a></li>
+            <li><a href="#projects"><i class="fas fa-briefcase"></i><span>Projects</span></a></li>
+            <li><a href="#contact"><i class="fas fa-envelope"></i><span>Contact</span></a></li>
+            <div class="indicator"></div>
+        </ul>
+
+        <div class="settings-container">
+            <button class="settings-btn" id="settingsBtn" aria-label="Settings">
+                <i class="fas fa-cog"></i>
+                <span>Settings</span>
+            </button>
+            <div class="settings-menu" id="settingsMenu">
+                <div class="settings-header">Appearance</div>
+                <div class="setting-item">
+                    <div class="setting-info">
+                        <i class="fas fa-moon" id="themeIcon"></i>
+                        <span>Dark Mode</span>
+                    </div>
+                    <label class="switch">
+                        <input type="checkbox" id="themeCheckbox" checked>
+                        <span class="slider"></span>
+                    </label>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="home" class="hero">
+        <div class="hero-content">
+            <h1>Hi, I'm <span class="highlight">Mohammednur Seid</span></h1>
+            <p>Information Technology Student at Bahir Dar University &amp; Full-Stack Developer</p>
+            <a href="#projects" class="btn">View My Work</a>
+        </div>
+    </header>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+        <h2>About Me</h2>
+        <div class="about-container">
+            <p>
+                I am a passionate Information Technology student at <strong>Bahir Dar University</strong>, specializing
+                in building clean, modular, and efficient software applications. My development philosophy focuses on
+                writing clean code following robust architectural patterns like MVC (Model-View-Controller). I love
+                solving complex technical problems and transforming logical concepts into user-friendly digital tools.
+            </p>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section bg-light">
+        <h2>Technical Skills</h2>
+        <div class="skills-grid">
+            <div class="skill-card">
+                <i class="fab fa-java"></i>
+                <h3>Java &amp; JavaFX</h3>
+                <p>Desktop application development, modern UI implementation, and system architecture.</p>
+            </div>
+            <div class="skill-card">
+                <i class="fas fa-code"></i>
+                <h3>C# &amp; .NET</h3>
+                <p>Backend structures, desktop logic, and modular programming.</p>
+            </div>
+            <div class="skill-card">
+                <i class="fab fa-python"></i>
+                <h3>Python &amp; Flask</h3>
+                <p>Web backend frameworks, API development, and data integration.</p>
+            </div>
+            <div class="skill-card">
+                <i class="fas fa-database"></i>
+                <h3>SQL &amp; Databases</h3>
+                <p>Relational databases including SQLite and Microsoft SQL Server management.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section">
+        <h2>Featured Projects</h2>
+        <div class="projects-grid">
+
+            <div class="project-card">
+                <h3>Online Course Enrollment System</h3>
+                <p class="tech-tag">Java 17 / JavaFX 21</p>
+                <p>A comprehensive academic management tool featuring role-based access control, relational database
+                    parsing, and automated performance reporting.</p>
+            </div>
+
+            <div class="project-card">
+                <h3>Distributed Voting System</h3>
+                <p class="tech-tag">Java / Sockets / JavaFX</p>
+                <p>A secure multi-client network voting environment driven by socket programming, transactional state
+                    consistency, and client-side credential validation wrappers.</p>
+            </div>
+
+            <div class="project-card">
+                <h3>Cross-Lingual Information Retrieval System</h3>
+                <p class="tech-tag">Python / Flask</p>
+                <p>An algorithmic retrieval suite facilitating cross-language query transformations and indexing
+                    architectures between English and Amharic text layers.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section bg-light">
+        <h2>Get In Touch</h2>
+        <p class="contact-subtext">Have a project in mind or want to collaborate? Drop me a message below.</p>
+
+        <!--
+          Note: Replace the form action URL below with your actual Formspree endpoint
+          or use action="mailto:yourname@example.com" if you prefer raw browser mail redirection.
+        -->
+        <form action="https://formspree.io/f/your_formspree_id_here" method="POST" class="contact-form">
+            <div class="form-group">
+                <label for="name">Name</label>
+                <input type="text" id="name" name="name" required placeholder="Your Name">
+            </div>
+            <div class="form-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email" required placeholder="your.email@example.com">
+            </div>
+            <div class="form-group">
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="6" required
+                    placeholder="Write your message here..."></textarea>
+            </div>
+            <button type="submit" class="btn">Send Message</button>
+        </form>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Mohammednur Seid. All rights reserved.</p>
+        <div class="social-icons">
+            <a href="https://github.com" target="_blank"><i class="fab fa-github"></i></a>
+            <a href="https://linkedin.com" target="_blank"><i class="fab fa-linkedin"></i></a>
+        </div>
+    </footer>
+
+    <!-- Interactive Scripts: Navbar scroll, Theme Switcher, Settings dropdown & Sliding Indicator -->
+    <script>
+        // ── Navbar Scroll shrink effect ──────────────────────────────────────
+        window.addEventListener('scroll', () => {
+            const navbar = document.querySelector('.navbar');
+            navbar.classList.toggle('scrolled', window.scrollY > 20);
+        });
+
+        // ── Settings Dropdown toggle ─────────────────────────────────────────
+        const settingsBtn = document.getElementById('settingsBtn');
+        const settingsMenu = document.getElementById('settingsMenu');
+
+        settingsBtn.addEventListener('click', (e) => {
+            e.stopPropagation();
+            settingsMenu.classList.toggle('active');
+        });
+
+        document.addEventListener('click', (e) => {
+            if (!settingsMenu.contains(e.target) && e.target !== settingsBtn) {
+                settingsMenu.classList.remove('active');
+            }
+        });
+
+        // ── Dark / Light Theme toggling ──────────────────────────────────────
+        const themeCheckbox = document.getElementById('themeCheckbox');
+        const themeIcon = document.getElementById('themeIcon');
+
+        function applyTheme(theme) {
+            if (theme === 'light') {
+                document.documentElement.setAttribute('data-theme', 'light');
+                themeCheckbox.checked = false;
+                themeIcon.className = 'fas fa-sun';
+            } else {
+                document.documentElement.removeAttribute('data-theme');
+                themeCheckbox.checked = true;
+                themeIcon.className = 'fas fa-moon';
+            }
+            // Re-align the sliding indicator after theme transition finishes
+            setTimeout(() => { if (activeLink) moveIndicator(activeLink); }, 350);
+        }
+
+        // Restore from localStorage or default to dark
+        const savedTheme = localStorage.getItem('portfolio-theme') || 'dark';
+        applyTheme(savedTheme);
+
+        themeCheckbox.addEventListener('change', () => {
+            const nextTheme = themeCheckbox.checked ? 'dark' : 'light';
+            applyTheme(nextTheme);
+            localStorage.setItem('portfolio-theme', nextTheme);
+        });
+
+        // ── Sliding Active Indicator ─────────────────────────────────────────
+        const links = document.querySelectorAll('.nav-links a');
+        const navLinksContainer = document.querySelector('.nav-links');
+        const indicator = document.querySelector('.indicator');
+        let activeLink = null;
+
+        function moveIndicator(target) {
+            if (!target || !indicator || !navLinksContainer) return;
+            const targetRect = target.getBoundingClientRect();
+            const parentRect = navLinksContainer.getBoundingClientRect();
+            indicator.style.left = `${targetRect.left - parentRect.left}px`;
+            indicator.style.width = `${targetRect.width}px`;
+            indicator.style.height = `${targetRect.height}px`;
+            indicator.style.top = `${targetRect.top - parentRect.top}px`;
+            indicator.style.opacity = '1';
+        }
+
+        function setActive(target) {
+            links.forEach(l => l.classList.remove('active'));
+            if (target) {
+                target.classList.add('active');
+                activeLink = target;
+                moveIndicator(activeLink);
+            }
+        }
+
+        // Hover preview + click activation
+        links.forEach(link => {
+            link.addEventListener('click', () => setActive(link));
+            link.addEventListener('mouseenter', () => moveIndicator(link));
+        });
+
+        // Snap indicator back to active tab when mouse leaves nav
+        navLinksContainer.addEventListener('mouseleave', () => {
+            if (activeLink) moveIndicator(activeLink);
+            else indicator.style.opacity = '0';
+        });
+
+        // Recalculate on resize (e.g. font scaling, orientation change)
+        window.addEventListener('resize', () => {
+            if (activeLink) moveIndicator(activeLink);
+        });
+
+        // Default indicator to Home on load (or matching hash)
+        window.addEventListener('load', () => {
+            const hash = window.location.hash;
+            let initial = hash ? document.querySelector(`.nav-links a[href="${hash}"]`) : null;
+            if (!initial) initial = document.querySelector('.nav-links a[href="#home"]');
+            if (initial) setActive(initial);
+        });
+
+        // ── Scroll Spy via IntersectionObserver ──────────────────────────────
+        const sections = document.querySelectorAll('section, header.hero');
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (!entry.isIntersecting) return;
+                const id = entry.target.getAttribute('id');
+                const matchingLink = id
+                    ? document.querySelector(`.nav-links a[href="#${id}"]`)
+                    : null;
+
+                if (matchingLink) {
+                    setActive(matchingLink);
+                } else if (entry.target.classList.contains('hero')) {
+                    links.forEach(l => l.classList.remove('active'));
+                    indicator.style.opacity = '0';
+                    activeLink = null;
+                }
+            });
+        }, { root: null, rootMargin: '-30% 0px -55% 0px', threshold: 0 });
+
+        sections.forEach(s => observer.observe(s));
+    </script>
+
+</body>
+
+</html>
