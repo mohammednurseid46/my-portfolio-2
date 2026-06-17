@@ -605,6 +605,33 @@ input:checked + .slider:before { transform: translateX(22px); }
     color: var(--btn-text);
 }
 
+/* ── Hero button row ── */
+.hero-btns {
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+/* Outlined / ghost variant */
+.btn-outline {
+    background: transparent;
+    color: var(--primary);
+    border: 2px solid var(--primary);
+    box-shadow: 0 4px 14px var(--btn-shadow);
+}
+
+.btn-outline:hover {
+    background: var(--btn-gradient);
+    color: var(--btn-text);
+    border-color: transparent;
+    box-shadow: 0 6px 20px var(--btn-shadow-hover);
+}
+
+.btn-outline i {
+    margin-right: 0.4rem;
+}
+
 /* ═══════════════════════════════════════════════════
    Footer
 ═══════════════════════════════════════════════════ */
